@@ -119,6 +119,7 @@
 
 **Errors**
 
+* 413 payload too large
 * 401 token invalid
 * 400 missing file
 
