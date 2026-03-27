@@ -167,7 +167,7 @@
 * headers (обязательно):
 
   * `Content-Type: <content_type>`
-  * `Cache-Control: public, max-age=<seconds>`
+  * `Cache-Control: public, s-maxage=<seconds>, max-age=<seconds>`
   * `ETag: "<opaque>"`
 
 **Conditional GET**
